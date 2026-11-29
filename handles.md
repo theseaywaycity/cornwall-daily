@@ -1,0 +1,41 @@
+# Verified Instagram handles for mentions
+
+Only mention handles on this list. Every one has been confirmed to exist and belongs to an
+organization, not a private person. Add a new handle only after confirming the account exists
+and is the organization's official account.
+
+Never mention: individuals (including politicians, councillors and the mayor), police,
+unions, political groups, or any account connected to the account owner.
+
+## News sources (credit the outlet when the story comes from them)
+- Cornwall Seaway News: @seawaynews (their bio invites tags)
+- YourTV Cornwall: @yourtvcornwall
+
+## City and agencies
+- City of Cornwall: @cityofcornwall
+- Cornwall Recreation (City): @cornwallrecreation
+- Cornwall Public Library: @cornwallpubliclibrary
+- Cornwall Tourism: @cornwalltourism
+- Choose Cornwall (Economic Development): @choosecornwall
+- Cornwall business: @cornwallbiz
+- SDG Tourism: @sdgtourism
+- Raisin Region Conservation Authority: @raisinregion
+- Parks of the St. Lawrence: @parksofthestlawrence
+- Great River Ontario Health Team: @greatriveroht
+- Community Paramedic Integration Project: @cpip_npo
+
+## Community groups, charities and events
+- United Way SDG: @unitedwaysdg
+- Habitat for Humanity Cornwall & Counties: @habitatcornwall
+- Ontario SPCA Cornwall: @ospca_cornwall
+- Alzheimer Society Cornwall & District: @alzheimercornwall
+- Guindon Park Trailkeepers: @guindonparktrailkeepers
+- Cornwall Art Walk: @cornwallartwalk
+- Cornwall Culture Fest: @cornwallculturefestsdga
+- Cornwall Canada Day: @cornwallcanadaday
+- Cline House Gallery: @clinehousegallery
+- Run for Cornwall: @run_for_cornwall
+- Bird Friendly Cornwall: @birdfriendlycornwall
+- Cornwall BMX: @crnwlbmx
+- Mohawk Council of Akwesasne: @mcakwesasne
+- Akwesasne Pow Wow: @akwesasnepowwow

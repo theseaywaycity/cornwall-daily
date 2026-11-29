@@ -59,6 +59,12 @@ Pick up to the daily maximum. Don't pick weak stories to fill slots.
 4. Look at the PNG with the Read tool and check it looks right: no overflow, no typos.
 5. Caption: 60–180 words, original wording (no copying article sentences), friendly and clear.
    Include key details, a line "Source: <publisher>", and 3–5 hashtags such as #Cornwall #CornwallOntario #SeawayCity plus one topical tag.
+   **Mentions:** read `handles.md`. Mention up to 2 organizations from that list that are
+   directly part of the story (the group running the event, the charity helped, the City for City news),
+   written naturally in the caption (e.g. "the @guindonparktrailkeepers"). If the source is
+   Cornwall Seaway News, end the source line with "Source: Cornwall Seaway News (@seawaynews)".
+   Only use handles on that list; never guess a handle, and never mention individuals.
+   If no listed organization is involved, mention none.
    Instagram links aren't clickable, so write website names plainly (e.g. haveyoursaycornwall.ca).
 6. Never use publisher photos or any image other than the rendered graphic.
 
