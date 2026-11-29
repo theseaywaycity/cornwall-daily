@@ -8,6 +8,7 @@ date | slot | category | headline | source | buffer id
 2026-11-26 | 12:00 p.m. | NEWS | City grants for local non-profits get a refresh | https://theseeker.ca/2026/11/cornwall-refreshes-its-municipal-grants-program-with-four-funding-streams/ | 6b0824504ffbd8bc59ad7b14
 2026-11-27 | 12:00 p.m. | COMMUNITY | Help fill a micro home with toys for local kids | https://www.cornwallseawaynews.com/local/sparkys-toy-drive-running-until-dec-16/ | 6b0975b71fd46e62e741af69
 2026-11-28 | 12:00 p.m. | EVENT | Weekend plans: a tea, euchre and a family breakfast | https://www.cornwallseawaynews.com/local/pop-in-this-weekend-november-27-29-2026/ (+ https://www.cornwallseawaynews.com/local/community-events-november-25-2026/) | 6b0ac738c6d7f1e7223f0bb7
+2026-11-29 | 12:00 p.m. | NEWS | Overnight warming centre opens Tuesday | https://theseeker.ca/2026/11/cornwall-overnight-warming-centre-opens-december-1-at-former-parisien-manor/ | 6b0c18c6b0c89c1e6029cd42
 
 ## Considered and skipped
 - 2026-11-23: "Outstanding legal victory" in lawsuit (Seaway News): lawsuit, excluded topic.
@@ -38,3 +39,8 @@ date | slot | category | headline | source | buffer id
 - 2026-11-28: Cornwall Santa Claus Parade 2026 (Seaway News, Nov 26): photo caption only, no details; skipped.
 - 2026-11-28: Upcoming items from Seaway News Nov 25 calendar kept as backups: Avonmore Christmas craft & bake sale Dec 5-6 (Tagwi SS); Nicholas Tea Dec 5; Lancaster Santa parade Dec 5; Chanukah menorah lighting Dec 8, 5:30 p.m. near city hall; Centennial Choir concert Dec 11.
 - 2026-11-28: Choose Cornwall Year in Review (Dec 3) and NG911 launch (Dec 10) still held for Dec 1+ two-slot days.
+- 2026-11-29: Fetches of all seven source homepages refused (PROVENANCE_REQUIRED); worked around via WebSearch result URLs (Seeker Daily Brief Nov 28, Seaway News events/local pages).
+- 2026-11-29: Police auto-theft grant, Claude Poirier council appointment, 17-year-old assault charge, 26 charges in safety initiative: crime/political, excluded.
+- 2026-11-29: Dr. Horn closing Akwesasne practice Jan 19 (Seeker brief): health-access item, sensitive and source not fetched; skipped.
+- 2026-11-29: CRTC cellphone fee order (Seeker brief): national, not local; skipped.
+- 2026-11-29: Avonmore Christmas craft & bake sale Dec 5-6 (Tagwi SS, free) and Lancaster Santa parade Dec 5, 2 p.m., re-verified on Seaway News Nov 25 calendar: strong EVENT backups for Dec 1-4.
