@@ -9,6 +9,7 @@ date | slot | category | headline | source | buffer id
 2026-11-27 | 12:00 p.m. | COMMUNITY | Help fill a micro home with toys for local kids | https://www.cornwallseawaynews.com/local/sparkys-toy-drive-running-until-dec-16/ | 6b0975b71fd46e62e741af69
 2026-11-28 | 12:00 p.m. | EVENT | Weekend plans: a tea, euchre and a family breakfast | https://www.cornwallseawaynews.com/local/pop-in-this-weekend-november-27-29-2026/ (+ https://www.cornwallseawaynews.com/local/community-events-november-25-2026/) | 6b0ac738c6d7f1e7223f0bb7
 2026-11-29 | 12:00 p.m. | NEWS | Overnight warming centre opens Tuesday | https://theseeker.ca/2026/11/cornwall-overnight-warming-centre-opens-december-1-at-former-parisien-manor/ | 6b0c18c6b0c89c1e6029cd42
+2026-11-30 | 12:00 p.m. | COMMUNITY | Giving Tuesday gifts to Beyond 21 count double | https://theseeker.ca/2026/11/beyond-21-launches-giving-tuesday-campaign-with-25000-donor-match/ | 6b0d6a1726a04d6a5a4d68f9
 
 ## Considered and skipped
 - 2026-11-23: "Outstanding legal victory" in lawsuit (Seaway News): lawsuit, excluded topic.
@@ -44,3 +45,9 @@ date | slot | category | headline | source | buffer id
 - 2026-11-29: Dr. Horn closing Akwesasne practice Jan 19 (Seeker brief): health-access item, sensitive and source not fetched; skipped.
 - 2026-11-29: CRTC cellphone fee order (Seeker brief): national, not local; skipped.
 - 2026-11-29: Avonmore Christmas craft & bake sale Dec 5-6 (Tagwi SS, free) and Lancaster Santa parade Dec 5, 2 p.m., re-verified on Seaway News Nov 25 calendar: strong EVENT backups for Dec 1-4.
+- 2026-11-30: Fetches of cornwallseawaynews.com (homepage, /local/), standard-freeholder.com, cornwall.ca/en/news, choosecornwall.ca/news, cornwalltourism.com/events refused (PROVENANCE_REQUIRED); theseeker.ca homepage and articles fetched OK. WebSearch returned no usable Cornwall news results.
+- 2026-11-30: Kinsmen $6,500 for Christmas Fund turkeys (Seeker brief): registration deadline (Dec 3) and Dec 17 distribution cited from a September report; not confirmed for 2026, skipped. Possible backup if ccxf.ca details can be verified.
+- 2026-11-30: Auto-theft police grant, nurse-ratio letter, opinion columns: crime/political, excluded. CRTC cellphone fees, MPAC assessment notices, Canada Post loss, Alto rail: not local / political, skipped.
+- 2026-11-30: Holiday train photo post (Seeker): Merrickville, not Cornwall, no date; skipped. Farm Boy 45th, BBBS gala, St. Andrew's Ball, crafters fair: past events/recaps, skipped.
+- 2026-11-30: Backups still held for Dec 1+: Choose Cornwall Year in Review (Dec 3), Avonmore craft & bake sale (Dec 5-6), Lancaster Santa parade (Dec 5), NG911 launch (Dec 10), Chanukah menorah lighting (Dec 8).
+- 2026-11-30: Weekly report (Nov 23-29): 7 posts sent, 0 errors; Buffer metrics show 0 reach/views/reactions (likely not yet synced from Instagram).
