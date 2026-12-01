@@ -10,6 +10,8 @@ date | slot | category | headline | source | buffer id
 2026-11-28 | 12:00 p.m. | EVENT | Weekend plans: a tea, euchre and a family breakfast | https://www.cornwallseawaynews.com/local/pop-in-this-weekend-november-27-29-2026/ (+ https://www.cornwallseawaynews.com/local/community-events-november-25-2026/) | 6b0ac738c6d7f1e7223f0bb7
 2026-11-29 | 12:00 p.m. | NEWS | Overnight warming centre opens Tuesday | https://theseeker.ca/2026/11/cornwall-overnight-warming-centre-opens-december-1-at-former-parisien-manor/ | 6b0c18c6b0c89c1e6029cd42
 2026-11-30 | 12:00 p.m. | COMMUNITY | Giving Tuesday gifts to Beyond 21 count double | https://theseeker.ca/2026/11/beyond-21-launches-giving-tuesday-campaign-with-25000-donor-match/ | 6b0d6a1726a04d6a5a4d68f9
+2026-12-01 | 8:30 a.m. | BUSINESS | Cornwall's 2026 business year, recapped Thursday | https://choosecornwall.ca/news-english/year-in-review-meeting-set-for-december-3/ | 6b0ebb9194f1326fb5a11d71
+2026-12-01 | 5:30 p.m. | EVENT | A first for Cornwall: a public Chanukah celebration | https://www.cornwallseawaynews.com/local/community-events-november-25-2026/ | 6b0ebbdf94f1326fb5a13a17
 
 ## Considered and skipped
 - 2026-11-23: "Outstanding legal victory" in lawsuit (Seaway News): lawsuit, excluded topic.
@@ -51,3 +53,8 @@ date | slot | category | headline | source | buffer id
 - 2026-11-30: Holiday train photo post (Seeker): Merrickville, not Cornwall, no date; skipped. Farm Boy 45th, BBBS gala, St. Andrew's Ball, crafters fair: past events/recaps, skipped.
 - 2026-11-30: Backups still held for Dec 1+: Choose Cornwall Year in Review (Dec 3), Avonmore craft & bake sale (Dec 5-6), Lancaster Santa parade (Dec 5), NG911 launch (Dec 10), Chanukah menorah lighting (Dec 8).
 - 2026-11-30: Weekly report (Nov 23-29): 7 posts sent, 0 errors; Buffer metrics show 0 reach/views/reactions (likely not yet synced from Instagram).
+- 2026-12-01: Fetches of cornwallseawaynews.com (homepage, /local/ and article pages), standard-freeholder.com, cornwalltourism.com/events, theseeker.ca (direct) refused (PROVENANCE_REQUIRED); worked around via WebSearch result URLs (Seaway /local/ listing, Nov 25 events calendar, Seeker homepage). cornwall.ca/en/news still stale (May 2026 items).
+- 2026-12-01: Seaway "Chili for United Way", "Cornwall Santa Claus Parade 2026", Kinsmen donation, "Hitting all the right chords": article pages refused, facts unverifiable; skipped.
+- 2026-12-01: Akwesasne armed transit, council vacancy, assault charge, CT scanner (Alexandria health), Tree of Hope MMIWG2S+: political/crime/sensitive or out of area; skipped.
+- 2026-12-01: Seeker "A nice table" (personal profile) and "Christmas Tree of Gratitude" (Nova Scotia/Boston essay): not local news; skipped. Chamber ED stepping down Dec 31: not fetched, personnel item; skipped.
+- 2026-12-01: Backups re-verified on Seaway Nov 25 calendar: Avonmore craft & bake sale Dec 5-6 (Tagwi SS, free, avonmorefair.ca); Nicholas Tea Dec 5, 11am-1pm, St. Matthew's Lutheran; Lancaster Santa parade Dec 5, 2 p.m.; Centennial Choir concert Dec 11, 7 p.m., Aultsville Theatre; SVMA winter concert Dec 13, 1:30 p.m., Agora. NG911 launch (Dec 10) still held.
