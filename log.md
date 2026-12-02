@@ -12,6 +12,8 @@ date | slot | category | headline | source | buffer id
 2026-11-30 | 12:00 p.m. | COMMUNITY | Giving Tuesday gifts to Beyond 21 count double | https://theseeker.ca/2026/11/beyond-21-launches-giving-tuesday-campaign-with-25000-donor-match/ | 6b0d6a1726a04d6a5a4d68f9
 2026-12-01 | 8:30 a.m. | BUSINESS | Cornwall's 2026 business year, recapped Thursday | https://choosecornwall.ca/news-english/year-in-review-meeting-set-for-december-3/ | 6b0ebb9194f1326fb5a11d71
 2026-12-01 | 5:30 p.m. | EVENT | A first for Cornwall: a public Chanukah celebration | https://www.cornwallseawaynews.com/local/community-events-november-25-2026/ | 6b0ebbdf94f1326fb5a13a17
+2026-12-02 | 8:30 a.m. | NEWS | River's fish and wildlife on the rebound: have your say | https://theseeker.ca/2026/12/public-asked-to-weigh-in-as-st-lawrence-river-fish-and-wildlife-populations-near-not-impaired-status/ | 6b100e6b60f4a9e9a5478e2a
+2026-12-02 | 5:30 p.m. | EVENT | Saturday plans: a craft sale, a tea and a parade | https://www.cornwallseawaynews.com/local/community-events-november-25-2026/ | 6b100e76a025ae277b958575
 
 ## Considered and skipped
 - 2026-11-23: "Outstanding legal victory" in lawsuit (Seaway News): lawsuit, excluded topic.
@@ -59,3 +61,7 @@ date | slot | category | headline | source | buffer id
 - 2026-12-01: Seeker "A nice table" (personal profile) and "Christmas Tree of Gratitude" (Nova Scotia/Boston essay): not local news; skipped. Chamber ED stepping down Dec 31: not fetched, personnel item; skipped.
 - 2026-12-01: Backups re-verified on Seaway Nov 25 calendar: Avonmore craft & bake sale Dec 5-6 (Tagwi SS, free, avonmorefair.ca); Nicholas Tea Dec 5, 11am-1pm, St. Matthew's Lutheran; Lancaster Santa parade Dec 5, 2 p.m.; Centennial Choir concert Dec 11, 7 p.m., Aultsville Theatre; SVMA winter concert Dec 13, 1:30 p.m., Agora. NG911 launch (Dec 10) still held.
 - 2026-12-01 midday: no change. 5:30 p.m. Chanukah menorah post (6b0ebbdf94f1326fb5a13a17) kept. Fetches of cornwallseawaynews.com (homepage, /local/), standard-freeholder.com, cornwall.ca/en/news, cornwalltourism.com/events, theseeker.ca refused (PROVENANCE_REQUIRED); choosecornwall.ca/news read (newest item Nov 2). WebSearch returned no new Cornwall items published since the morning run.
+- 2026-12-02: Direct fetches of all seven source homepages refused (PROVENANCE_REQUIRED); worked around via WebSearch result URLs (theseeker.ca, theseeker.ca/tag/cornwall, Seaway Nov 25 events calendar re-fetched OK, choosecornwall.ca/news). cornwall.ca news only reachable via stale paginated pages.
+- 2026-12-02: St. Lawrence College online Leadership in Long-Term Care certificate (Seeker, Dec 1): online, not Cornwall-specific; possible backup.
+- 2026-12-02: ACFO-SDG campaign for new La Citadelle high school (Seeker): advocacy campaign, leaning political; skipped. Chamber ED stepping down: personnel item; skipped. Nurse understaffing survey: contentious health item; skipped.
+- 2026-12-02: Backups still held: NG911 launch (Dec 10), Chanukah menorah lighting (Dec 8, already posted Dec 1), Centennial Choir concert (Dec 11, 7 p.m., Aultsville Theatre), SVMA winter concert (Dec 13), Precious Blood breakfast (Dec 6).
