@@ -16,7 +16,7 @@ date | slot | category | headline | source | buffer id
 2026-12-02 | 5:30 p.m. | EVENT | Saturday plans: a craft sale, a tea and a parade | https://www.cornwallseawaynews.com/local/community-events-november-25-2026/ | 6b100e76a025ae277b958575
 2026-12-03 | 8:30 a.m. | NEWS | What should Cornwall's new arts centre offer? | https://www.cornwall.ca/en/news/posts/join-the-conversation-and-help-shape-the-future-of-cornwalls-new-arts-and-culture-centre/ (verified via cornwall.ca arts-and-culture-centre page + Seeker brief Nov 27) | 6b1161446d9f9c8fbe0b9abe
 2026-12-03 | 5:30 p.m. | COMMUNITY | A spaghetti supper with a big heart for veterans | https://www.cornwallseawaynews.com/local/spaghetti-dinner-helps-homeless-veterans/ | 6b1161442981d89f6ce89276
-2026-12-09 | 8:30 a.m. | EVENT | Open house Sunday at The Johnson, new rentals on Second St. (added at the owner's request; open house details from the owner) | https://cornwallrentals.ca/ | PENDING
+2026-12-09 | 8:30 a.m. | EVENT | Open house Sunday at The Johnson, new rentals on Second St. (added at the owner's request; open house details from the owner) | https://cornwallrentals.ca/ | 6b18c967ee4647a4ea51835c
 
 ## Considered and skipped
 - 2026-11-23: "Outstanding legal victory" in lawsuit (Seaway News): lawsuit, excluded topic.
