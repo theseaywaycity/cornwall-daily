@@ -15,6 +15,9 @@ Git commits use: name `Cornwall Daily`, email `theseawaycity@gmail.com`.
   The morning run schedules both slots (or fewer). The midday check (below) may replace or fill the 5:30 p.m. slot.
 - The maximum is a ceiling, not a quota. If fewer stories are good enough, post fewer. Zero is fine.
 - Never schedule a time that has already passed.
+- **Pre-booked slots:** before scheduling, use Buffer `list_posts` (status `scheduled`) to see today's
+  posts. If a slot already has a scheduled post (e.g. one added by the owner), leave it alone and
+  don't schedule another post in that slot. Fill only the open slots.
 
 ## Step 1: Gather candidates
 Check, at minimum:
