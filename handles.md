@@ -25,6 +25,13 @@ unions, political groups, or any account connected to the account owner.
 - Community Paramedic Integration Project: @cpip_npo
 
 ## Community groups, charities and events
+- Cornwall Community Hospital: @cornwallcommunityhospital
+- Agape Centre (food bank): @agapecentrecornwall
+- Kinsmen Cornwall / Farmers' Market: @kinsmenfarmersmarket
+- Cornwall Waterfest: @cornwallwaterfest
+- Beyond 21 Foundation: @hubforbeyond21
+- Aultsville Theatre: @aultsvilletheatre
+- St. Lawrence College: @stlawrencecollege
 - United Way SDG: @unitedwaysdg
 - Habitat for Humanity Cornwall & Counties: @habitatcornwall
 - Ontario SPCA Cornwall: @ospca_cornwall
