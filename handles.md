@@ -25,6 +25,11 @@ unions, political groups, or any account connected to the account owner.
 - Community Paramedic Integration Project: @cpip_npo
 
 ## Community groups, charities and events
+- Cornwall Comedy Festival: @cornwallcomedyfestival
+- Your Arts Council, Cornwall & The Counties: @yourartscouncil
+- Wood Brothers Brewing Co.: @woodbrothersbrewing2018
+- SDG Counties: @sdgcounties
+- Upper Canada Village: @uppercanadavill
 - Cornwall Community Hospital: @cornwallcommunityhospital
 - Agape Centre (food bank): @agapecentrecornwall
 - Kinsmen Cornwall / Farmers' Market: @kinsmenfarmersmarket
