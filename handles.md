@@ -25,6 +25,11 @@ unions, political groups, or any account connected to the account owner.
 - Community Paramedic Integration Project: @cpip_npo
 
 ## Community groups, charities and events
+- SDG Library: @sdglibrary
+- Rush Hour Escapes (escape rooms): @rushhourcornwall
+- Kid's Korner (toy and baby store): @kidskornercornwall
+- Sheep's Head Bistro: @sheepsheadbistro
+- Cornwall Wildcats Football Club: @cornwallwildcats
 - Cornwall Comedy Festival: @cornwallcomedyfestival
 - Your Arts Council, Cornwall & The Counties: @yourartscouncil
 - Wood Brothers Brewing Co.: @woodbrothersbrewing2018
