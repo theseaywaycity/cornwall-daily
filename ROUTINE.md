@@ -84,6 +84,19 @@ Pick up to the daily maximum. Don't pick weak stories to fill slots.
 Append to `log.md`, one line per post: date | slot | category | headline | source URL | Buffer post id.
 Also add a line for notable rejected stories and the reason (short). Commit and push.
 
+## Quiet-day evergreen posts
+News always comes first. Only when a slot would otherwise stay empty (no news item passed screening):
+- Use ONE item from `evergreen.md` for that slot. At most one evergreen post per day; if both slots are empty,
+  fill the 8:30 a.m. slot with news if possible, otherwise evergreen in one slot and leave the other empty.
+- The midday check may also fill an empty 5:30 p.m. slot with an evergreen item (same one-per-day limit).
+- Pick the least recently used item that fits the season; don't reuse an item within 90 days.
+- Use only the facts listed for that item, in original wording; follow its seasonal notes. Category HISTORY or COMMUNITY.
+  Headline should feel like a feature, e.g. "Did you know? Edison came to Cornwall in 1883".
+  Don't put today's date in a way that implies the item is news.
+- Mentions: only the ones listed under the item (all are on handles.md).
+- After scheduling, add "Used: YYYY-MM-DD" under the item in `evergreen.md`, log it in `log.md` as
+  EVERGREEN with the item number, and commit and push.
+
 ## Midday check (separate run, about 1 p.m. Eastern)
 - Before Dec 1, 2026: do nothing except say "warm-up week, midday check skipped" in the final message.
 - From Dec 1:
