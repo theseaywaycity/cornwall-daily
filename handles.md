@@ -25,6 +25,9 @@ unions, political groups, or any account connected to the account owner.
 - Community Paramedic Integration Project: @cpip_npo
 
 ## Community groups, charities and events
+- Fines Home Hardware: @fineshomehardware
+- Poirier Furniture: @poirier_furniture
+- Flowers Cornwall (florist, Pitt St.): @flowers.cornwall
 - SDG Library: @sdglibrary
 - Rush Hour Escapes (escape rooms): @rushhourcornwall
 - Kid's Korner (toy and baby store): @kidskornercornwall
