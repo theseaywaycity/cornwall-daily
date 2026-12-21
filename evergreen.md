@@ -75,6 +75,7 @@ Pick the least recently used item that fits the season. Categories: HISTORY or C
   Cornwall Tourism (https://cornwalltourism.com/explore/trails/)
 - Mention: @guindonparktrailkeepers, @cityofcornwall
 - Best season: winter (snowshoe/ski) or fall
+- Used: 2026-12-21
 
 ## E7. The Wood House museum (HISTORY)
 - The Cornwall Community Museum is in the Wood House, a stone Loyalist home built by William Wood
