@@ -34,6 +34,7 @@ Pick the least recently used item that fits the season. Categories: HISTORY or C
 - Sources: Ingenium collection (https://collections.ingeniumcanada.org/item/1992.2201.001);
   Cornwall Electric history (https://en.wikipedia.org/wiki/Cornwall_Electric)
 - Good hashtags: #CornwallHistory #CottonMillDistrict
+- Used: 2026-12-22
 
 ## E3. The power dam on Cornwall's doorstep (HISTORY)
 - The Moses-Saunders Power Dam straddles the Canada-U.S. border between Cornwall and Massena, N.Y.
