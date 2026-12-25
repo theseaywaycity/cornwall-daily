@@ -65,6 +65,7 @@ Pick the least recently used item that fits the season. Categories: HISTORY or C
   Choose Cornwall (https://choosecornwall.ca/news-english/business/visitor-information-centre-opens-in-lamoureux-park/);
   Where Ontario Began (https://whereontariobegan.ca/?p=9996)
 - Mention: @cityofcornwall
+- Used: 2026-12-25
 
 ## E6. Guindon Park, Cornwall's hidden gem (COMMUNITY)
 - A 500-acre smoke-free park in Cornwall's west end, off Vincent Massey Dr. W. / Highway 2, on the St. Lawrence.
